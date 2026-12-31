@@ -72,12 +72,12 @@ discarded.
 
 |               |                                      |
 | ------------- | ------------------------------------ |
-| Sanity Studio | v6                                   |
+| Sanity Studio | v6 (6.27 or newer) or v7             |
 | Node          | 22.12 or newer                       |
 | Aprimo        | A tenant with public links published |
 
-Studio v6 pulls `@sanity/ui` v4 and React 19, both of which this plugin builds
-against. It is not tested on older Studio majors.
+Studio v6 and v7 pull `@sanity/ui` v4 and React 19, both of which this plugin
+builds against. It is not tested on older Studio majors.
 
 ---
 
